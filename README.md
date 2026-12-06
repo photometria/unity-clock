@@ -11,16 +11,5 @@ This project renders an analog clock in Unity by mapping system time values to r
 - Hand movement implemented using `Quaternion.Euler`
 - Continuous updates handled in Unity `Update()` loop
 
-## Time-to-Rotation Mappings
-- Hours: 30° per hour
-- Minutes: 6° per minute
-- Seconds: 6° per second
-
-## What Did I Learn?
-- How Unity's Transform hierarchy works
-- How to use Quaternions for object rotation
-- How to get and use system time in C#
-- How Unity's Update() loop can be used for real-time updates
-
 ## Demo
  ![f902saE](https://github.com/integerincrement/unity-clock/assets/87837473/4aef5eaa-ca45-4aed-bf89-215dad2bbe40)
