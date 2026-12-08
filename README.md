@@ -2,9 +2,6 @@
 
 A simple real-time analog clock made in Unity using C#. The clock uses the computer's system time and updates the clock hands to match the current time.
 
-## Overview
-This project renders an analog clock in Unity by mapping system time values to rotational transformations of clock hand objects. The clock updates continuously using Unity’s frame update loop.
-
 ## Details
 - Gets the current time using `DateTime.Now.TimeOfDay`
 - Converts the hours, minutes, and seconds into rotation angles
